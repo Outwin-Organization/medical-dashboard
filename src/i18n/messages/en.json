@@ -1,0 +1,497 @@
+{
+  "common": {
+    "title": "Medical",
+    "description": "Providing trusted, patient-centered healthcare with compassion and excellence.",
+    "contactUs": "Contact Us",
+    "whatsappMessage": "Hello, I would like to inquire about your services."
+  },
+  "hero": {
+    "cta": {
+      "primary": "Book now",
+      "secondary": "services"
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Answers about Dr. Ali Hamed's clinic and dental services",
+    "hero": {
+      "badge": "Help Center",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Answers about Dr. Ali Hamed's clinic and dental services"
+    },
+    "list": {
+      "searchPlaceholder": "Search questions…",
+      "clearSearch": "Clear search",
+      "resultsCount": "{count} question found",
+      "resultsCountPlural": "{count} questions found",
+      "allCategories": "All",
+      "empty": {
+        "message": "No questions match your search. Try different keywords or clear the filters.",
+        "reset": "Reset filters"
+      }
+    },
+    "contact": {
+      "title": "Still have questions?",
+      "subtitle": "Can't find your answer? Contact Dr. Ali Hamed's clinic and we'll help you choose the right treatment.",
+      "button": "Contact Us"
+    },
+    "categories": {
+      "General": "General",
+      "Appointments": "Appointments",
+      "Treatments": "Treatments & Services",
+      "Emergency": "Dental Emergencies"
+    },
+    "items": {
+      "1": {
+        "question": "What services does Dr. Ali Hamed offer?",
+        "answer": "Dr. Ali Hamed provides cosmetic dentistry, dental implants, and orthodontics — including teeth whitening, smile design with veneers, gum treatment, and comprehensive check-ups. Each treatment plan is tailored after a thorough examination and diagnosis."
+      },
+      "2": {
+        "question": "What are the clinic's working hours?",
+        "answer": "The clinic is open Saturday through Thursday from 8:00 AM to 9:00 PM, and Friday from 10:00 AM to 6:00 PM. For urgent dental concerns outside these hours, contact us via the Contact page or WhatsApp and we will guide you on the next steps."
+      },
+      "3": {
+        "question": "Is dental treatment painful?",
+        "answer": "We prioritize your comfort using modern local anesthesia and gentle techniques. Most procedures cause little to no discomfort during the session. If you feel anxious about treatment, let us know when booking so we can discuss suitable sedation options."
+      },
+      "4": {
+        "question": "What happens during the first visit?",
+        "answer": "Your first visit starts with a full mouth, teeth, and gum examination, including digital X-rays when needed. Dr. Ali Hamed then explains the diagnosis, treatment options, estimated cost, and expected timeline — so you can choose the best plan for your smile."
+      },
+      "5": {
+        "question": "How can I book an appointment?",
+        "answer": "Book through the appointment form on the website, call one of our branches in Mansoura or Damietta, or reach us on WhatsApp. Mention the service you need (whitening, implants, braces, check-up, etc.) so we can allocate the right time slot."
+      },
+      "6": {
+        "question": "How early should I arrive before my appointment?",
+        "answer": "We recommend arriving 10–15 minutes early, especially for your first visit or before procedures such as implants or orthodontics. This allows time for registration and reviewing any previous X-rays or reports."
+      },
+      "7": {
+        "question": "What is your cancellation and rescheduling policy?",
+        "answer": "Please cancel or reschedule at least 24 hours before your appointment. Late cancellations may affect availability for other patients. To change your booking, contact reception or reschedule through the website as soon as possible."
+      },
+      "8": {
+        "question": "Do you offer a free initial consultation?",
+        "answer": "Yes. You can book an initial consultation to assess your condition and discuss options such as smile design, implants, or braces. During the visit we explain the steps and approximate duration with no obligation to proceed."
+      },
+      "9": {
+        "question": "Is professional teeth whitening safe and how long do results last?",
+        "answer": "Professional whitening at the clinic is safe when performed under a dentist's supervision, using approved materials and modern laser techniques. Results typically last 6–18 months depending on diet and home care. We provide aftercare instructions to help maintain your shade."
+      },
+      "10": {
+        "question": "Who is a good candidate for dental implants?",
+        "answer": "Ideal candidates have healthy gums and sufficient bone density at the implant site. In some cases bone grafting is needed first. Dr. Ali Hamed determines this after examination and X-rays, and explains immediate or conventional implant options."
+      },
+      "11": {
+        "question": "How long does orthodontic treatment take?",
+        "answer": "Duration depends on case severity and brace type (clear aligners or metal braces). Treatment usually takes 12–24 months with follow-up visits every 4–6 weeks. We set a clear timeline from the start and monitor your progress at each stage."
+      },
+      "12": {
+        "question": "What should I do if I break a tooth?",
+        "answer": "Save the broken piece in water or milk if possible and avoid touching the root. Rinse with lukewarm water and apply a cold compress to reduce swelling. Contact the clinic immediately, or go to the nearest dental emergency service if pain is severe or bleeding is heavy."
+      },
+      "13": {
+        "question": "When is tooth pain considered an emergency?",
+        "answer": "Tooth pain is urgent if it is severe and persistent, or accompanied by facial swelling, fever, or difficulty swallowing or opening your mouth. Call the clinic right away. If pain occurs with breathing difficulty or rapid throat swelling, go to the nearest general emergency department."
+      },
+      "14": {
+        "question": "What should I do about swelling or bleeding after a dental procedure?",
+        "answer": "Mild swelling for 24–48 hours after an implant or extraction is normal. Use cold compresses for 15 minutes with breaks, and take prescribed medication as directed. If bleeding continues for more than an hour despite gauze pressure, or swelling worsens significantly, contact the clinic immediately."
+      }
+    }
+  },
+  "testimonials": {
+    "section-badge": "Patient Stories",
+    "title": "Your feedback matters to us",
+    "text": "Share your experience with MedTrust",
+    "description": "At MedTrust, we believe your feedback is the cornerstone of improving the quality of our healthcare services. Share your story and help us serve you better.",
+    "text-title-first": "Complete confidentiality",
+    "description-title-first": "We respect your privacy and handle your feedback with the highest level of professionalism.",
+    "text-title-second": "Continuous improvement",
+    "description-title-second": "Every comment we receive is reviewed by our quality team.",
+    "form-title": "Leave a Review",
+    "form-first-field": "Name",
+    "form-second-field": "Rate the Service",
+    "submit-button": "Add Review",
+    "submitting": "Submitting...",
+    "form-third-field": "Your Feedback",
+    "name-placeholder": "Enter your name",
+    "review": "feedback",
+    "review-placeholder": "Enter your detailed feedback",
+    "page-title": "Real Experiences",
+    "page-subtitle": "Our Patients' Trust Is Our Priority",
+    "page-description": "We are proud to provide outstanding healthcare that leaves a positive impact on our patients' lives. Here's what those who trusted MedTrust have to say.",
+    "page-form-title": "Share Your Experience",
+    "page-form-subtitle": "Your feedback helps us improve our services to deliver the best possible care",
+    "form-button": "Write a Review",
+    "testimonial-empty": " No testimonials yet.",
+    "testimonial-sucess": "Your feedback has been submitted successfully.",
+    "testimonial-error": "Failed to submit your feedback. Please try again.",
+    "validation": {
+      "username-required": "Name is required",
+      "username-min-required": "Name must be at least 3 characters",
+      "username-regex-required": "Name must contain only letters and spaces",
+      "rating-required": "Rating is required",
+      "message-required": "Feedback message is required"
+    }
+  },
+  "auth": {
+    "user": {
+      "name": "name",
+      "welcome": "welcome",
+      "guest": "Guest",
+      "profile": {
+        "PATIENT": "Patient",
+        "ADMIN": "Admin",
+        "DOCTOR": "Doctor",
+        "RECEPTIONIST": "Receptionist"
+      }
+    },
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "google": "Continue with Google",
+      "noAccount": "Don't have an account?",
+      "forget-password": "Forgot your password?",
+      "signup": "Sign up",
+      "placeholders": {
+        "email": "Enter your email",
+        "password": "Enter your password"
+      },
+      "or": "or",
+      "status": {
+        "loading": "Loading..."
+      },
+      "errors": {
+        "email_error": "Please enter a valid email address",
+        "password_error": "Password must be at least 6 characters",
+        "invalid_credentials": "Email or password is incorrect",
+        "email_not_confirmed": "Please confirm your email address first",
+        "network_error": "Network error, please check your connection",
+        "generic_login_error": "Failed to login, please try again later",
+        "generic_logout_error": "Failed to logout, please try again"
+      },
+      "success": {
+        "logged_in": "Logged in successfully! Welcome back.",
+        "logged_out": "Logged out successfully."
+      }
+    },
+    "register": {
+      "title": "Create Account",
+      "fullName": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "phone": "Phone Number",
+      "submit": "Create Account",
+      "haveAccount": "Already have an account?",
+      "login": "Login",
+      "loading": "Loading",
+      "placeholders": {
+        "fullName": "Enter your full name",
+        "email": "Enter your email",
+        "password": "Enter your password",
+        "confirmPassword": "Re-enter your password",
+        "phone": "Enter your phone number"
+      },
+      "errors": {
+        "email_error": "Please enter a valid email address",
+        "password_error": "Password must be at least 9 characters",
+        "confirmPassword_error": "Passwords do not match",
+        "fullName_error": "Full name is required",
+        "phone_error": "Phone number is invalid",
+        "email_taken": "This email is already registered in our system",
+        "network_error": "Network error occurred, please check your connection and try again",
+        "generic_register_error": "Failed to create account, please try again later"
+      },
+      "success": {
+        "account_created": "Account created successfully! Redirecting to login page..."
+      }
+    },
+    "forget-password": {
+      "forgot-password": "forgot password?",
+      "forget-text": "worry not, we’ll send you instructions to help you reset it.",
+      "form": {
+        "email": {
+          "label": "Email",
+          "placeholder": "user@example.com"
+        },
+        "submit": {
+          "continue": "Continue",
+          "no-account": "Don’t have an account yet?  <span> Create one now! </span>",
+          "loading": "Loading..."
+        },
+        "schema": {
+          "email-required": "email is required",
+          "email-invalid": "Invalid email"
+        }
+      },
+      "forget-message": " token sent to your email",
+      "forget-error": "An error occurred while sending the OTP code."
+    },
+    "verifyPassword": {
+      "title": "Enter the OTP Code",
+      "description": "We have sent a 6-digit code to",
+      "edit": "Edit",
+      "resendOtp": "Send a new code",
+      "submit": "Verify OTP",
+      "Contact": "Need help? <span>Contact us</span>",
+      "loading": "Verifying...",
+      "new-otp-sent": "a new OTP have been sent to your email.",
+      "otp-sent": " OTP have been sent to your email.",
+      "otp-schema": "OTP must be 6 digits code",
+      "request-another-code": "You can request another code in",
+      "successfully-reset-toast": "Your Password has been successfully reset.",
+      "otp-notsend": "  Didn’t receive the code?",
+      "otp-resend": " Resend",
+      "empty": "your OTP is required"
+    },
+    "reset-password": {
+      "token": "token",
+      "placeholder-token": "enter your token",
+      "create-new-password": "create a new password",
+      "reset-text": "Set a strong password to secure your account.",
+      "form": {
+        "password": {
+          "old-password": "Password",
+          "new-password": "Confirm Password"
+        },
+        "submit": {
+          "reset": "Reset Password",
+          "contact": "Need help? <span> Contact us </span>"
+        },
+        "schema": {
+          "password-required": "your password is required",
+          "password-min": "Password must be at least 8 characters long.",
+          "password-uppercase": "Password must contain at least one uppercase letter.",
+          "password-lowercase": "Password must contain at least one lowercase letter.",
+          "password-number": "Password must contain at least one number.",
+          "password-character": "Password must contain at least one special character.",
+          "confirmpassword-required": "your Confirm Password is required",
+          "password-match": "Passwords do not match"
+        }
+      },
+      "reset-message": " Your password has been successfully updated",
+      "reset-error": "Something went wrong. Please try again."
+    }
+  },
+  "about": {
+    "page-title": "About Us",
+    "page-subtitle": "Learn more about our vision, mission, and the medical team.",
+    "intro-title": "Who We Are",
+    "intro-text": "We are a leading healthcare provider dedicated to delivering premium, evidence-based medical care. Our facility is equipped with state-of-the-art technology, and our team is committed to your health and well-being from diagnosis to recovery.",
+    "team-title": "Our Medical Team",
+    "team-subtitle": "Meet the experts behind our exceptional care.",
+    "read-more": "Read Full Profile",
+    "single-doctor-title": "About the Doctor",
+    "single-doctor-subtitle": "Discover the medical expertise and qualifications ensuring your best healthcare."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Doctor",
+    "services": "Services",
+    "works": "Works",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "booking": "Booking"
+  },
+  "footer": {
+    "brand": {
+      "name": "Medical",
+      "tagline": "Providing trusted, patient-centered healthcare with compassion and excellence since 2010."
+    },
+    "links": {
+      "quickLinksTitle": "Quick Links",
+      "legalTitle": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "phone": "01029752463",
+      "email": "info@medical.com",
+      "address": "El-Geish Street, Mansoura, Dakahlia, Egypt",
+      "hours": "Sat – Thu: 9 AM – 9 PM | Fri: 2 PM – 8 PM"
+    },
+    "social": {
+      "followUs": "Follow us on social media"
+    },
+    "bottom": {
+      "copyright": "© {year} · Made with love by <brand>Outwin</brand> · All rights reserved."
+    }
+  },
+  "doctor": {
+    "section-badge": "Meet Your Doctor",
+    "name": "Dr. Ali Hamed",
+    "title": "Your Smile is Our Commitment",
+    "description": "Specializing in dental and cosmetic dentistry, providing comprehensive dental care with the latest techniques and full attention to patient comfort.",
+    "section-title": "Expert Dental Care You Can Trust",
+    "section-subtitle": "Led by a board-certified specialist committed to your dental health and beautiful smile.",
+    "specialty": "Cosmetic Dentistry & Dental Implants",
+    "bio": "A board-certified dentist with over 15 years of experience in cosmetic dentistry, dental implants, and orthodontics. Holder of multiple international certifications, specializing in smile design and same-day implants. He believes that a beautiful smile starts with healthy teeth and a relationship of mutual trust with the patient.",
+    "license": "Medical License",
+    "experience": "Years of Experience",
+    "education-title": "Education & Training",
+    "education": {
+      "0": {
+        "degree": "BDS – Bachelor of Dental Surgery"
+      },
+      "1": {
+        "degree": "Fellowship in Cosmetic Dentistry & Implants"
+      },
+      "2": {
+        "degree": "MSc Orthodontics"
+      }
+    },
+    "certifications-title": "Certifications",
+    "stats": {
+      "cases": "Dental Cases Handled",
+      "surgeries": "Implants Placed",
+      "branches": "Clinic Branches",
+      "experience": "Years of Experience"
+    },
+    "cta": "Book a Free Consultation",
+    "page-title": "Doctor Profile",
+    "page-subtitle": "Transparency, Expertise, and Trust"
+  },
+  "booking": {
+    "title": "Book Your Appointment",
+    "titleStart": "Book Your ",
+    "titleHighlight": "Appointment",
+    "details": {
+      "name": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "service": "Select Service",
+      "date": "Select Date",
+      "Time": "Select Time",
+      "note": "Write Your Notes"
+    },
+    "errors": {
+      "name_error": "please enter a 3 characters at least",
+      "phone_error": "please enter a valid phone number",
+      "email_error": "please enter a valid email address",
+      "service_error": "please choose 1 at least",
+      "date_error": "please enter a valid date",
+      "time_error": "please enter a valid time"
+    },
+    "placeholders": {
+      "email_placeholder": "enter your email",
+      "name_placeholder": "enter your name",
+      "service_placeholder": "Select a service..."
+    },
+    "confirm": "Confirm Booking",
+    "loading": "Loading..."
+  },
+  "services": {
+    "section-badge": "Our Services",
+    "section-title": "Top Dental Services We Offer",
+    "section-title-start": "Top ",
+    "section-title-highlight": "Dental Services",
+    "section-title-end": " We Offer",
+    "section-subtitle": "We provide a comprehensive range of dental services using the latest technologies, ensuring a healthy, beautiful smile and a comfortable treatment experience.",
+    "page-title": "Dental Services",
+    "page-subtitle": "We are here to provide the best care for your teeth and smile",
+    "cta": "Discover More",
+    "view-all": "View All Services",
+    "feature-1": "Latest dental devices and digital technologies",
+    "feature-2": "Accurate and comprehensive follow-up after treatment",
+    "items": {
+      "1": {
+        "title": "Teeth Whitening",
+        "description": "Professional teeth whitening using the latest laser techniques and safe materials to achieve a bright, radiant smile."
+      },
+      "2": {
+        "title": "Dental Implants",
+        "description": "Permanent dental implants using advanced technology to give you natural-looking and functional teeth for life."
+      },
+      "3": {
+        "title": "Orthodontics",
+        "description": "Clear and traditional braces to correct misalignment and achieve a perfectly straight smile."
+      },
+      "4": {
+        "title": "Smile Design",
+        "description": "Complete smile makeover using porcelain veneers and crowns to give you a stunning and flawless appearance."
+      },
+      "5": {
+        "title": "Gum Treatment",
+        "description": "Diagnosis and treatment of gum diseases using the latest techniques to protect your teeth from early loss."
+      },
+      "6": {
+        "title": "Routine Dental Check-ups",
+        "description": "Comprehensive periodic check-ups for early detection of dental issues and cleaning to maintain your oral health."
+      }
+    }
+  },
+  "contactPage": {
+    "title": "Contact Our Clinic",
+    "subtitle": "Get in touch with one of our branches or send us a message directly.",
+    "formTitle": "Send us a Message",
+    "branchesTitle": "Our Branches",
+    "branch1": {
+      "name": "Mansoura Branch (Main)",
+      "address": "El-Geish St., in front of Mansoura University Hospital, Mansoura, Dakahlia",
+      "phone": "01029752463"
+    },
+    "branch2": {
+      "name": "Damietta Branch",
+      "address": "Amr Ibn El-Aas St., Downtown, Damietta",
+      "phone": "01029752463"
+    },
+    "branch3": {
+      "name": "Mansoura Branch – Abd El-Salam Aref",
+      "address": "Abd El-Salam Aref St., Doctors Tower, 3rd Floor, Mansoura",
+      "phone": "01029752463"
+    },
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending..."
+    },
+    "success": "Your message has been sent successfully. We will get back to you soon!"
+  },
+  "worksPage": {
+    "title": "Our Works",
+    "subtitle": "Explore real dental transformation cases from Dr. Ali Hamed's patients.",
+    "badge": "Before & After",
+    "viewBefore": "Before Treatment",
+    "viewAfter": "After Treatment",
+    "bookingNow": "Booking Now",
+    "cases": {
+      "1": {
+        "title": "Hollywood Smile Design",
+        "description": "Patient suffering from yellowing and uneven teeth. A complete smile makeover was achieved using 12 porcelain veneers in just two sessions.",
+        "condition": "Yellowing & Uneven Teeth",
+        "procedure": "Porcelain Veneers",
+        "recoveryTime": "2 Sessions"
+      },
+      "2": {
+        "title": "Same-Day Dental Implants",
+        "description": "Patient who lost 4 front teeth. 4 immediate implants were placed in a single session with temporary crowns fitted the same day.",
+        "condition": "Missing Front Teeth",
+        "procedure": "Immediate Implants & Temp Crowns",
+        "recoveryTime": "1 Session"
+      },
+      "3": {
+        "title": "Clear Aligner Orthodontics",
+        "description": "Young patient with severe dental crowding. Treated with clear aligners over 14 months to achieve a perfect, symmetrical smile.",
+        "condition": "Severe Dental Crowding",
+        "procedure": "Clear Aligners",
+        "recoveryTime": "14 Months"
+      },
+      "4": {
+        "title": "Full Mouth Rehabilitation",
+        "description": "Patient with severe acid erosion affecting all teeth. Complete full-mouth restoration with porcelain crowns to rebuild bite height and aesthetics.",
+        "condition": "Severe Erosion & Collapsed Bite",
+        "procedure": "Full Mouth Crowns",
+        "recoveryTime": "4 Sessions"
+      }
+    }
+  }
+}
